@@ -20,7 +20,7 @@
 <div align="center"> <img height="160" src="https://github-readme-stats.vercel.app/api?username=ZallyS2&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=DA70D6&icon_color=B57EDC&text_color=c9d1d9" /> <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZallyS2&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=DA70D6&text_color=c9d1d9" /> </div>
 
 <h2> 💌 Let's connect </h2>
-<p> <a href="https://www.instagram.com/zzappiello.o/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a> <a href="https://www.linkedin.com/in/laila-zappiello/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="mailto:lailazappiello90@gmail.com"><img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" /></a> <a href="https://wa.me/5511981642627"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a> </p>
+<p> <a href="https://www.instagram.com/zappiello.o/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a> <a href="https://www.linkedin.com/in/laila-zappiello/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="mailto:lailazappiello90@gmail.com"><img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" /></a> <a href="https://wa.me/5511981642627"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a> </p>
 <div align="center">
 
 <br/>
