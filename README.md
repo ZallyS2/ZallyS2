@@ -17,8 +17,8 @@
 <p> <img src="https://img.shields.io/badge/C%23-8A2BE2?style=for-the-badge&logo=sharp&logoColor=white" /> <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white" /> <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" /> <img src="https://img.shields.io/badge/Linux-222222?style=for-the-badge&logo=linux&logoColor=FCC624" /> <img src="https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white" /> </p>
 <h2>📊 GitHub Stats </h2>
 <div align="center">
-  <img height="160" src="https://SEU-DOMINIO.vercel.app/api?username=ZallyS2&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=DA70D6&icon_color=B57EDC&text_color=c9d1d9" />
-  <img height="160" src="https://SEU-DOMINIO.vercel.app/api/top-langs/?username=ZallyS2&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=DA70D6&text_color=c9d1d9" />
+  <img height="160" src="https://github-stats-extended.vercel.app/api?username=ZallyS2&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=DA70D6&icon_color=B57EDC&text_color=c9d1d9" />
+  <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ZallyS2&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=DA70D6&text_color=c9d1d9" />
 </div>
 
 <h2> 💌 Let's connect </h2>
