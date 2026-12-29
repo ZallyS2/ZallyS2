@@ -18,7 +18,7 @@
 <h2>📊 GitHub Stats </h2>
 <div align="center">
   <img height="160" src="https://github-stats-extended.vercel.app/api?username=ZallyS2&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=DA70D6&icon_color=B57EDC&text_color=c9d1d9" />
-  <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ZallyS2&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=DA70D6&text_color=c9d1d9" />
+  <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ZallyS2&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=DA70D6&text_color=c9d1d9&hide=shaderlab,css,scss,less" />
 </div>
 
 <h2> 💌 Let's connect </h2>
